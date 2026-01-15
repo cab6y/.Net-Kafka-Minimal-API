@@ -1,0 +1,8 @@
+.vs/
+_deployConfig.json
+
+# Build output directories
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
